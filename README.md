@@ -77,5 +77,6 @@ A web-based banking application built with HTML, CSS and JavaScript.
 <!-- PROJECTS:START -->
 ## Public Repositories
 
-New public projects coming soon.
+- [project-canary](https://github.com/JamalNewland/project-canary) — CSS
+- [OpdrachtenJavaScript](https://github.com/JamalNewland/OpdrachtenJavaScript) — HTML
 <!-- PROJECTS:END -->
