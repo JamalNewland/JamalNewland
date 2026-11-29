@@ -77,6 +77,6 @@ A web-based banking application built with HTML, CSS and JavaScript.
 <!-- PROJECTS:START -->
 ## Public Repositories
 
-- [project-canary](https://github.com/JamalNewland/project-canary) — JavaScript
+- [project-estella](https://github.com/JamalNewland/project-estella) — JavaScript / Python
 - [OpdrachtenJavaScript](https://github.com/JamalNewland/OpdrachtenJavaScript) — HTML
 <!-- PROJECTS:END -->
