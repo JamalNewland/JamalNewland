@@ -82,6 +82,6 @@ A web-based banking application built with HTML, CSS and JavaScript.
 <!-- PROJECTS:START -->
 ## Public Repositories
 
-- [project-estella](https://github.com/JamalNewland/project-estella) — JavaScript / Python
+- [project-estella](https://github.com/JamalNewland/project-estella) — JavaScript
 - [OpdrachtenJavaScript](https://github.com/JamalNewland/OpdrachtenJavaScript) — HTML
 <!-- PROJECTS:END -->
