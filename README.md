@@ -60,10 +60,10 @@ A web-based banking application built with HTML, CSS and JavaScript.
 
 <div align="center">
 <h3>E.S.T.E.L.L.A.</h3>
-<p>Local AI for Historical Research, Culture & Storytelling.</p>
-<a href="https://github.com/JamalNewland/project-estella">
-  <img src="https://raw.githubusercontent.com/JamalNewland/project-estella/estella-redesign/assets/readme/astral-amazon.jpg" width="100%" alt="E.S.T.E.L.L.A. — Historical AI">
-</a>
+<p><strong>Personal Autonomous AI System</strong></p>
+<p>Local AI • Intelligent Model Routing • Task Automation</p>
+<p>Agent Orchestration & Self-Improvement — Roadmap</p>
+<p>🔒 Private Project | 🟢 Active Development</p> 
 
 <a href="https://github.com/JamalNewland/mijn-bank">
   <img src="./assets/bank.svg" width="100%" alt="East Blue Bank">
