@@ -82,5 +82,5 @@ A web-based banking application built with HTML, CSS and JavaScript.
 <!-- PROJECTS:START -->
 ## Public Repositories
 
-- [OpdrachtenJavaScript](https://github.com/JamalNewland/OpdrachtenJavaScript) — HTML
+- [OpdrachtenJavaScript](https://github.com/JamalNewland/OpdrachtenJavaScript) — JavaScript
 <!-- PROJECTS:END -->
